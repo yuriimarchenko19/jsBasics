@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота: Робота з DOM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <section class="card">
+      <h2>Динамічна зміна тексту</h2>
+      <h1 id="mainHeading">Початковий заголовок сторінки</h1>
+      <button id="changeTextBtn">Змінити текст</button>
+    </section>
+
+    <section class="card">
+      <h2>Привітання та валідація</h2>
+      <div class="input-group">
+        <input type="text" id="nameInput" placeholder="Введіть ваше ім'я">
+        <button id="greetBtn">Привітатися</button>
+        <button id="clearBtn" class="secondary-btn">Очистити</button>
+      </div>
+      <p id="resultMessage"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
